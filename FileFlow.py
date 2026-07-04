@@ -712,5 +712,5 @@ with delete_tab:
         else:
             st.info("No files found yet.")
 
-st.markdown('<div class="ff-footer">Built with Python and Streamlit · FileFlow 2026</div>', unsafe_allow_html=True)
+st.markdown('<div class="ff-footer">Built with Python and Streamlit · FileFlow 2026 · Made with ❤️ by Aryan</div>', unsafe_allow_html=True)
 st.markdown("</main>", unsafe_allow_html=True)
